@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STL Visual Summary</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f8fb;
+  --ink: #18212f;
+  --muted: #687385;
+  --line: #dce3ee;
+  --panel: #ffffff;
+  --accent: #155eef;
+}
+body {
+  margin: 0;
+  font: 14px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px;
+}
+h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+p {
+  color: var(--muted);
+  margin: 0 0 22px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 2px rgba(18, 28, 45, 0.05);
+}
+.card h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+th:first-child, td:first-child {
+  text-align: left;
+}
+th {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>STL Visual Summary</h1>
+  <p>Aggregated geometry overlap, layer-level change, volume difference, and alignment drift across all STL comparisons.</p>
+  <div class="grid">
+    <section class="card"><h2>Visual Summary</h2><img src="visual_summary.png" alt="visual_summary.png"></section><section class="card"><h2>Change Heatmap</h2><img src="change_heatmap.png" alt="change_heatmap.png"></section><section class="card"><h2>Layer Change Heatmap</h2><img src="layer_change_heatmap.png" alt="layer_change_heatmap.png"></section><section class="card"><h2>Volume Difference</h2><img src="volume_difference.png" alt="volume_difference.png"></section>
+  </div>
+  <section class="card" style="margin-top:18px; overflow:auto;">
+    <h2>Summary Table</h2>
+    <table><thead><tr><th>Case</th><th>Global IoU</th><th>Mean Layer IoU</th><th>Min Layer IoU</th><th>Volume Change</th><th>Centroid Drift</th><th>Needs Alignment</th></tr></thead><tbody><tr><td>Bunny Supports MeshMixer</td><td>98.35%</td><td>97.17%</td><td>55.76%</td><td>0.00%</td><td>5.53 mm</td><td>yes</td></tr><tr><td>Cube 30 30 6</td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td>0.00%</td><td>0.00 mm</td><td>no</td></tr><tr><td>CustomM16Screw</td><td>98.89%</td><td>98.37%</td><td>94.56%</td><td>-0.00%</td><td>0.57 mm</td><td>yes</td></tr><tr><td>Pyramid</td><td>98.69%</td><td>97.89%</td><td>83.36%</td><td>-0.00%</td><td>0.85 mm</td><td>yes</td></tr><tr><td>Test Artifact</td><td>99.16%</td><td>99.13%</td><td>95.93%</td><td>-0.00%</td><td>0.64 mm</td><td>yes</td></tr><tr><td>bolt 25x8</td><td>95.02%</td><td>93.54%</td><td>75.26%</td><td>0.01%</td><td>0.94 mm</td><td>yes</td></tr><tr><td>nut 6x9</td><td>91.31%</td><td>91.81%</td><td>79.51%</td><td>0.05%</td><td>0.03 mm</td><td>no</td></tr></tbody></table>
+  </section>
+</main>
+</body>
+</html>

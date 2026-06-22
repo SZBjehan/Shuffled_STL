@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G-code Visual Summary</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f8fb;
+  --ink: #18212f;
+  --muted: #687385;
+  --line: #dce3ee;
+  --panel: #ffffff;
+  --accent: #155eef;
+}
+body {
+  margin: 0;
+  font: 14px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px;
+}
+h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+p {
+  color: var(--muted);
+  margin: 0 0 22px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 2px rgba(18, 28, 45, 0.05);
+}
+.card h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+th:first-child, td:first-child {
+  text-align: left;
+}
+th {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>G-code Visual Summary</h1>
+  <p>Aggregated toolpath overlap and material usage differences across all generated G-code comparisons.</p>
+  <div class="grid">
+    <section class="card"><h2>Visual Summary</h2><img src="visual_summary.png" alt="visual_summary.png"></section><section class="card"><h2>Change Heatmap</h2><img src="change_heatmap.png" alt="change_heatmap.png"></section><section class="card"><h2>Layer Change Heatmap</h2><img src="layer_change_heatmap.png" alt="layer_change_heatmap.png"></section><section class="card"><h2>Material Usage Difference</h2><img src="material_usage_difference.png" alt="material_usage_difference.png"></section>
+  </div>
+  <section class="card" style="margin-top:18px; overflow:auto;">
+    <h2>Summary Table</h2>
+    <table><thead><tr><th>Case</th><th>Mean IoU</th><th>Min IoU</th><th>Extrusion Change</th><th>A Extrusion</th><th>B Extrusion</th><th>Retract Change</th></tr></thead><tbody><tr><td>Bunny Supports MeshMixer</td><td>97.34%</td><td>53.88%</td><td>4.20%</td><td>15,272.93 mm</td><td>15,915.00 mm</td><td>4.77%</td></tr><tr><td>Cube 30 30 6</td><td>93.09%</td><td>45.05%</td><td>0.00%</td><td>1,588.11 mm</td><td>1,588.11 mm</td><td>0.00%</td></tr><tr><td>CustomM16Screw</td><td>99.71%</td><td>93.95%</td><td>-0.90%</td><td>9,064.83 mm</td><td>8,982.79 mm</td><td>-2.70%</td></tr><tr><td>Test Artifact</td><td>99.33%</td><td>96.42%</td><td>-2.19%</td><td>2,419.01 mm</td><td>2,366.01 mm</td><td>-3.49%</td></tr><tr><td>bolt 25x8</td><td>98.02%</td><td>93.54%</td><td>5.45%</td><td>2,820.09 mm</td><td>2,973.86 mm</td><td>6.84%</td></tr><tr><td>nut 6x9</td><td>99.95%</td><td>99.78%</td><td>-0.35%</td><td>1,338.18 mm</td><td>1,333.53 mm</td><td>-0.44%</td></tr></tbody></table>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+    "input_files": {
+        "gcode_a": "/home/szb/AM_Slicing/Trimesh_Slicing_Manual/random_mix_idea/GroundTruth_Gcode/Bunny_Supports_MeshMixer_PLA_ENDER3.gcode",
+        "gcode_b": "/home/szb/AM_Slicing/Trimesh_Slicing_Manual/random_mix_idea/output_G1/G1_Bunny_Supports_MeshMixer_PLA_ENDER3.gcode"
+    },
+    "output_folders": {
+        "base_dir": "evaluate_gcode_output/Bunny_Supports_MeshMixer_PLA_ENDER3__vs__G1_Bunny_Supports_MeshMixer_PLA_ENDER3",
+        "reports_dir": "evaluate_gcode_output/Bunny_Supports_MeshMixer_PLA_ENDER3__vs__G1_Bunny_Supports_MeshMixer_PLA_ENDER3/reports",
+        "plots_dir": "evaluate_gcode_output/Bunny_Supports_MeshMixer_PLA_ENDER3__vs__G1_Bunny_Supports_MeshMixer_PLA_ENDER3/plots",
+        "layer_images_dir": "evaluate_gcode_output/Bunny_Supports_MeshMixer_PLA_ENDER3__vs__G1_Bunny_Supports_MeshMixer_PLA_ENDER3/layer_images"
+    },
+    "settings": {
+        "resolution_mm_per_pixel": 0.1,
+        "line_width_mm": 0.45,
+        "z_tolerance_mm": 0.05,
+        "pairing": "z",
+        "z_round_digits": 3,
+        "layer_images_saved": true
+    },
+    "metadata_a": {
+        "path": "./GroundTruth_Gcode/Bunny_Supports_MeshMixer_PLA_ENDER3.gcode",
+        "total_lines": 192041,
+        "motion_lines": 158545,
+        "num_layers_detected": 254,
+        "unsupported_arc_lines_G2_G3": 0
+    },
+    "metadata_b": {
+        "path": "./output_G1/G1_Bunny_Supports_MeshMixer_PLA_ENDER3.gcode",
+        "total_lines": 200934,
+        "motion_lines": 163998,
+        "num_layers_detected": 254,
+        "unsupported_arc_lines_G2_G3": 0
+    },
+    "global_toolpath_iou": {
+        "global_rasterized_toolpath_iou_percent": 96.30420827430252,
+        "global_a_covered_by_b_percent": 99.02408222548472,
+        "global_b_covered_by_a_percent": 97.22700184697108,
+        "global_intersection_pixels": 7574560,
+        "global_union_pixels": 7865243,
+        "global_a_pixels": 7649210,
+        "global_b_pixels": 7790593
+    },
+    "layerwise_summary": {
+        "num_compared_layer_pairs": 254,
+        "num_layer_pairs_with_extrusion_toolpaths": 251,
+        "mean_toolpath_iou_percent": 97.33766502018574,
+        "median_toolpath_iou_percent": 98.16870258985966,
+        "min_toolpath_iou_percent": 53.87767573105195,
+        "max_toolpath_iou_percent": 100.0,
+        "std_toolpath_iou_percent": 3.9514259853907383,
+        "worst_layer_pair_index": 0,
+        "worst_layer_z_a_mm": 0.2,
+        "worst_layer_z_b_mm": 0.2,
+        "worst_layer_toolpath_iou_percent": 53.87767573105195,
+        "best_layer_pair_index": 1,
+        "best_layer_z_a_mm": 0.28,
+        "best_layer_z_b_mm": 0.28,
+        "best_layer_toolpath_iou_percent": 100.0,
+        "mean_extrusion_amount_change_percent": 4.859569884648335,
+        "mean_extrusion_path_length_change_percent": 1.6799096622211778
+    },
+    "global_material_summary": {
+        "a_total_extrusion_amount_mm": 15272.92703000001,
+        "b_total_extrusion_amount_mm": 15915.001240000018,
+        "total_extrusion_amount_change_percent": 4.204002341782992,
+        "a_total_extrusion_path_length_mm": 151452.04060627188,
+        "b_total_extrusion_path_length_mm": 155388.7642391026,
+        "total_extrusion_path_length_change_percent": 2.599320297746911,
+        "a_total_travel_distance_mm": 22896.345694159027,
+        "b_total_travel_distance_mm": 23782.038172045668,
+        "total_travel_distance_change_percent": 3.8682700275292663,
+        "a_total_extrusion_moves": 133843,
+        "b_total_extrusion_moves": 137954,
+        "total_extrusion_moves_difference": 4111,
+        "a_total_travel_moves": 4209,
+        "b_total_travel_moves": 4329,
+        "total_travel_moves_difference": 120,
+        "a_total_retraction_count": 14679,
+        "b_total_retraction_count": 15367,
+        "total_retraction_count_difference": 688,
+        "a_total_retraction_amount_mm": 10265.0,
+        "b_total_retraction_amount_mm": 10755.0,
+        "total_retraction_amount_change_percent": 4.773502191914272
+    }
+}

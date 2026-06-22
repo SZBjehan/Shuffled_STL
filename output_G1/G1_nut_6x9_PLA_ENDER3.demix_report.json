@@ -1,0 +1,255 @@
+{
+  "input_gcode": "./input_G2/G2_nut_6x9_PLA_ENDER3.gcode",
+  "output_gcode": "output_G1/G1_nut_6x9_PLA_ENDER3.gcode",
+  "key_json": "./output_S2_keys/S2_nut_6x9_key.json",
+  "extrusion_mode": "relative",
+  "layer_count": 30,
+  "script_1_key_summary": {
+    "layer_height": 0.2,
+    "preserve_ratio": 0.1,
+    "window_size": 5,
+    "seed": 42
+  },
+  "reorder_report": [
+    {
+      "output_layer_position": 1,
+      "original_layer_id": 1,
+      "source_mixed_layer_position": 1,
+      "old_z": 0.2,
+      "new_z": 0.2,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 2,
+      "original_layer_id": 2,
+      "source_mixed_layer_position": 2,
+      "old_z": 0.4,
+      "new_z": 0.4,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 3,
+      "original_layer_id": 3,
+      "source_mixed_layer_position": 3,
+      "old_z": 0.6,
+      "new_z": 0.6,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 4,
+      "original_layer_id": 4,
+      "source_mixed_layer_position": 4,
+      "old_z": 0.8,
+      "new_z": 0.8,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 5,
+      "original_layer_id": 5,
+      "source_mixed_layer_position": 5,
+      "old_z": 1.0,
+      "new_z": 1.0,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 6,
+      "original_layer_id": 6,
+      "source_mixed_layer_position": 8,
+      "old_z": 1.6,
+      "new_z": 1.2,
+      "z_delta": -0.40000000000000013
+    },
+    {
+      "output_layer_position": 7,
+      "original_layer_id": 7,
+      "source_mixed_layer_position": 6,
+      "old_z": 1.2,
+      "new_z": 1.4,
+      "z_delta": 0.19999999999999996
+    },
+    {
+      "output_layer_position": 8,
+      "original_layer_id": 8,
+      "source_mixed_layer_position": 7,
+      "old_z": 1.4,
+      "new_z": 1.6,
+      "z_delta": 0.20000000000000018
+    },
+    {
+      "output_layer_position": 9,
+      "original_layer_id": 9,
+      "source_mixed_layer_position": 13,
+      "old_z": 2.6,
+      "new_z": 1.8,
+      "z_delta": -0.8
+    },
+    {
+      "output_layer_position": 10,
+      "original_layer_id": 10,
+      "source_mixed_layer_position": 12,
+      "old_z": 2.4,
+      "new_z": 2.0,
+      "z_delta": -0.3999999999999999
+    },
+    {
+      "output_layer_position": 11,
+      "original_layer_id": 11,
+      "source_mixed_layer_position": 11,
+      "old_z": 2.2,
+      "new_z": 2.2,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 12,
+      "original_layer_id": 12,
+      "source_mixed_layer_position": 10,
+      "old_z": 2.0,
+      "new_z": 2.4,
+      "z_delta": 0.3999999999999999
+    },
+    {
+      "output_layer_position": 13,
+      "original_layer_id": 13,
+      "source_mixed_layer_position": 9,
+      "old_z": 1.8,
+      "new_z": 2.6,
+      "z_delta": 0.8
+    },
+    {
+      "output_layer_position": 14,
+      "original_layer_id": 14,
+      "source_mixed_layer_position": 18,
+      "old_z": 3.6,
+      "new_z": 2.8,
+      "z_delta": -0.8000000000000003
+    },
+    {
+      "output_layer_position": 15,
+      "original_layer_id": 15,
+      "source_mixed_layer_position": 17,
+      "old_z": 3.4,
+      "new_z": 3.0,
+      "z_delta": -0.3999999999999999
+    },
+    {
+      "output_layer_position": 16,
+      "original_layer_id": 16,
+      "source_mixed_layer_position": 16,
+      "old_z": 3.2,
+      "new_z": 3.2,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 17,
+      "original_layer_id": 17,
+      "source_mixed_layer_position": 15,
+      "old_z": 3.0,
+      "new_z": 3.4,
+      "z_delta": 0.3999999999999999
+    },
+    {
+      "output_layer_position": 18,
+      "original_layer_id": 18,
+      "source_mixed_layer_position": 14,
+      "old_z": 2.8,
+      "new_z": 3.6,
+      "z_delta": 0.8000000000000003
+    },
+    {
+      "output_layer_position": 19,
+      "original_layer_id": 19,
+      "source_mixed_layer_position": 23,
+      "old_z": 4.6,
+      "new_z": 3.8,
+      "z_delta": -0.7999999999999998
+    },
+    {
+      "output_layer_position": 20,
+      "original_layer_id": 20,
+      "source_mixed_layer_position": 22,
+      "old_z": 4.4,
+      "new_z": 4.0,
+      "z_delta": -0.40000000000000036
+    },
+    {
+      "output_layer_position": 21,
+      "original_layer_id": 21,
+      "source_mixed_layer_position": 21,
+      "old_z": 4.2,
+      "new_z": 4.2,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 22,
+      "original_layer_id": 22,
+      "source_mixed_layer_position": 20,
+      "old_z": 4.0,
+      "new_z": 4.4,
+      "z_delta": 0.40000000000000036
+    },
+    {
+      "output_layer_position": 23,
+      "original_layer_id": 23,
+      "source_mixed_layer_position": 19,
+      "old_z": 3.8,
+      "new_z": 4.6,
+      "z_delta": 0.7999999999999998
+    },
+    {
+      "output_layer_position": 24,
+      "original_layer_id": 24,
+      "source_mixed_layer_position": 24,
+      "old_z": 4.8,
+      "new_z": 4.8,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 25,
+      "original_layer_id": 25,
+      "source_mixed_layer_position": 26,
+      "old_z": 5.2,
+      "new_z": 5.0,
+      "z_delta": -0.20000000000000018
+    },
+    {
+      "output_layer_position": 26,
+      "original_layer_id": 26,
+      "source_mixed_layer_position": 25,
+      "old_z": 5.0,
+      "new_z": 5.2,
+      "z_delta": 0.20000000000000018
+    },
+    {
+      "output_layer_position": 27,
+      "original_layer_id": 27,
+      "source_mixed_layer_position": 27,
+      "old_z": 5.4,
+      "new_z": 5.4,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 28,
+      "original_layer_id": 28,
+      "source_mixed_layer_position": 28,
+      "old_z": 5.6,
+      "new_z": 5.6,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 29,
+      "original_layer_id": 29,
+      "source_mixed_layer_position": 29,
+      "old_z": 5.8,
+      "new_z": 5.8,
+      "z_delta": 0.0
+    },
+    {
+      "output_layer_position": 30,
+      "original_layer_id": 30,
+      "source_mixed_layer_position": 30,
+      "old_z": 6.0,
+      "new_z": 6.0,
+      "z_delta": 0.0
+    }
+  ]
+}

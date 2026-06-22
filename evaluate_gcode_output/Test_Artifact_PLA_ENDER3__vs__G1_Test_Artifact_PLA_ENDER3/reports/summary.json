@@ -1,0 +1,85 @@
+{
+    "input_files": {
+        "gcode_a": "/home/szb/AM_Slicing/Trimesh_Slicing_Manual/random_mix_idea/GroundTruth_Gcode/Test_Artifact_PLA_ENDER3.gcode",
+        "gcode_b": "/home/szb/AM_Slicing/Trimesh_Slicing_Manual/random_mix_idea/output_G1/G1_Test_Artifact_PLA_ENDER3.gcode"
+    },
+    "output_folders": {
+        "base_dir": "evaluate_gcode_output/Test_Artifact_PLA_ENDER3__vs__G1_Test_Artifact_PLA_ENDER3",
+        "reports_dir": "evaluate_gcode_output/Test_Artifact_PLA_ENDER3__vs__G1_Test_Artifact_PLA_ENDER3/reports",
+        "plots_dir": "evaluate_gcode_output/Test_Artifact_PLA_ENDER3__vs__G1_Test_Artifact_PLA_ENDER3/plots",
+        "layer_images_dir": "evaluate_gcode_output/Test_Artifact_PLA_ENDER3__vs__G1_Test_Artifact_PLA_ENDER3/layer_images"
+    },
+    "settings": {
+        "resolution_mm_per_pixel": 0.1,
+        "line_width_mm": 0.45,
+        "z_tolerance_mm": 0.05,
+        "pairing": "z",
+        "z_round_digits": 3,
+        "layer_images_saved": true
+    },
+    "metadata_a": {
+        "path": "./GroundTruth_Gcode/Test_Artifact_PLA_ENDER3.gcode",
+        "total_lines": 19049,
+        "motion_lines": 15612,
+        "num_layers_detected": 30,
+        "unsupported_arc_lines_G2_G3": 0
+    },
+    "metadata_b": {
+        "path": "./output_G1/G1_Test_Artifact_PLA_ENDER3.gcode",
+        "total_lines": 18884,
+        "motion_lines": 15474,
+        "num_layers_detected": 30,
+        "unsupported_arc_lines_G2_G3": 0
+    },
+    "global_toolpath_iou": {
+        "global_rasterized_toolpath_iou_percent": 99.38819050421637,
+        "global_a_covered_by_b_percent": 99.747672150998,
+        "global_b_covered_by_a_percent": 99.63870061289062,
+        "global_intersection_pixels": 1080777,
+        "global_union_pixels": 1087430,
+        "global_a_pixels": 1083511,
+        "global_b_pixels": 1084696
+    },
+    "layerwise_summary": {
+        "num_compared_layer_pairs": 30,
+        "num_layer_pairs_with_extrusion_toolpaths": 26,
+        "mean_toolpath_iou_percent": 99.33397613832388,
+        "median_toolpath_iou_percent": 99.84369616068935,
+        "min_toolpath_iou_percent": 96.42312094620374,
+        "max_toolpath_iou_percent": 100.0,
+        "std_toolpath_iou_percent": 0.9252583216855575,
+        "worst_layer_pair_index": 15,
+        "worst_layer_z_a_mm": 3.0,
+        "worst_layer_z_b_mm": 3.0,
+        "worst_layer_toolpath_iou_percent": 96.42312094620374,
+        "best_layer_pair_index": 1,
+        "best_layer_z_a_mm": 0.28,
+        "best_layer_z_b_mm": 0.28,
+        "best_layer_toolpath_iou_percent": 100.0,
+        "mean_extrusion_amount_change_percent": -1.7253577175516825,
+        "mean_extrusion_path_length_change_percent": 0.19851238370992294
+    },
+    "global_material_summary": {
+        "a_total_extrusion_amount_mm": 2419.013029999999,
+        "b_total_extrusion_amount_mm": 2366.0146599999994,
+        "total_extrusion_amount_change_percent": -2.190908826977249,
+        "a_total_extrusion_path_length_mm": 25200.041751762463,
+        "b_total_extrusion_path_length_mm": 25233.683479102907,
+        "total_extrusion_path_length_change_percent": 0.13349869683486212,
+        "a_total_travel_distance_mm": 2766.933281728277,
+        "b_total_travel_distance_mm": 2749.9482712232248,
+        "total_travel_distance_change_percent": -0.613856886872355,
+        "a_total_extrusion_moves": 12666,
+        "b_total_extrusion_moves": 12602,
+        "total_extrusion_moves_difference": -64,
+        "a_total_travel_moves": 509,
+        "b_total_travel_moves": 497,
+        "total_travel_moves_difference": -12,
+        "a_total_retraction_count": 1739,
+        "b_total_retraction_count": 1683,
+        "total_retraction_count_difference": -56,
+        "a_total_retraction_amount_mm": 1575.0,
+        "b_total_retraction_amount_mm": 1520.0,
+        "total_retraction_amount_change_percent": -3.492063492063492
+    }
+}

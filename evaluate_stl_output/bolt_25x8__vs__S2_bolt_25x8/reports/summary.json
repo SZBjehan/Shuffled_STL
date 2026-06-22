@@ -1,0 +1,94 @@
+{
+    "input_files": {
+        "stl_a": "/home/szb/AM_Slicing/Trimesh_Slicing_Manual/random_mix_idea/input_STLs/bolt_25x8.stl",
+        "stl_b": "/home/szb/AM_Slicing/Trimesh_Slicing_Manual/random_mix_idea/output_S2/S2_bolt_25x8.stl"
+    },
+    "output_folders": {
+        "base_dir": "evaluate_stl_output/bolt_25x8__vs__S2_bolt_25x8",
+        "reports_dir": "evaluate_stl_output/bolt_25x8__vs__S2_bolt_25x8/reports",
+        "plots_dir": "evaluate_stl_output/bolt_25x8__vs__S2_bolt_25x8/plots"
+    },
+    "settings": {
+        "global_method": "layer",
+        "voxel_pitch_mm": 1.0,
+        "layer_height_mm": 0.2,
+        "alignment_tolerance_mm": 0.25,
+        "zoom_plot": false
+    },
+    "mesh_info": {
+        "mesh_a_vertices": 2055,
+        "mesh_a_faces": 4106,
+        "mesh_b_vertices": 35111,
+        "mesh_b_faces": 70170,
+        "mesh_a_watertight": true,
+        "mesh_b_watertight": false,
+        "mesh_a_volume_mm3": 1575.2591034614497,
+        "mesh_b_volume_mm3": 1575.4342587736603
+    },
+    "alignment_check": {
+        "needs_alignment": true,
+        "tolerance_mm": 0.25,
+        "centroid_a": [
+            -9.813968984709177e-07,
+            0.00029546469545202345,
+            12.645409226748582
+        ],
+        "centroid_b": [
+            -5.085500677394688e-08,
+            0.0004352879648167176,
+            11.706263996836912
+        ],
+        "centroid_distance_mm": 0.9391452403208228,
+        "bbox_min_distance_mm": 2.3193359410811354e-07,
+        "bbox_max_distance_mm": 2.3193359410811354e-07,
+        "extent_a_mm": [
+            13.8564,
+            12.0,
+            30.0
+        ],
+        "extent_b_mm": [
+            13.856399536132812,
+            12.0,
+            30.0
+        ],
+        "extent_difference_percent": 1.3194242132955773e-06,
+        "pca_axis_angles_degrees": [
+            1.749368767069185,
+            3.3369703856724846,
+            2.8647470689354044
+        ],
+        "max_pca_axis_angle_degrees": 3.3369703856724846,
+        "reasons": [
+            "Centroid distance is 0.9391 mm, which is greater than tolerance 0.2500 mm."
+        ]
+    },
+    "global_iou_from_layers": {
+        "method": "layer_integrated_2d_iou",
+        "layer_height_mm": 0.2,
+        "approx_volume_a_mm3": 1575.4342642784568,
+        "approx_volume_b_mm3": 1575.4342612975088,
+        "approx_intersection_volume_mm3": 1535.2353049989588,
+        "approx_union_volume_mm3": 1615.6332205770022,
+        "design_match_iou": 0.9502375201536581,
+        "design_match_percent": 95.02375201536582,
+        "a_covered_by_b_percent": 97.44838866394029,
+        "b_covered_by_a_percent": 97.44838884832664,
+        "missing_from_b_relative_to_a_percent": 2.5516113360597115,
+        "extra_in_b_relative_to_b_percent": 2.551611151673361
+    },
+    "global_3d_iou_voxel": null,
+    "layerwise_2d_iou_summary": {
+        "num_layers_compared": 150,
+        "mean_layer_iou_percent": 93.54302093689981,
+        "median_layer_iou_percent": 91.42319878244263,
+        "min_layer_iou_percent": 75.26475023905009,
+        "max_layer_iou_percent": 99.99999834922964,
+        "std_layer_iou_percent": 5.88782270539331,
+        "worst_layer_index": 34,
+        "worst_layer_z_mm": 6.900000000000001,
+        "worst_layer_iou_percent": 75.26475023905009,
+        "best_layer_index": 12,
+        "best_layer_z_mm": 2.5000000000000004,
+        "best_layer_iou_percent": 99.99999834922964
+    }
+}
